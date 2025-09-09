@@ -1,27 +1,29 @@
-/* Em src/index.css */
+/* src/index.css */
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@600;800;900&display=swap');
 @import "tailwindcss";
 
 :root {
-  /* Paleta Híbrida: Base "Statamic" + Cores "Passa a Bola" */
-  --mnta: #58C14E;   /* Verde Menta – será nosso novo destaque principal! */
-  --vio:  #6B3FA0;   /* Violeta – será usado no "glow" de fundo */
-  --rosa: #D56AA0;   /* Rosa - também pode ser usado no "glow" */
+  /* Paleta Original "Passa a Bola" */
+  --passa-lilas: #6B3FA0;   /* Lilás original */
+  --passa-verde: #58C14E;   /* Verde original */
+  --passa-rosa: #D56AA0;    /* Rosa original */
 
-  --bg-dark:     #0D0D11;   /* Fundo principal, preto suave */
-  --bg-off-dark: #131318;   /* Fundo para cards e elementos elevados */
-  --text-light:  #F5F5F7;   /* Cor de texto principal */
-  --text-muted:  #A1A1AA;   /* Cor para textos secundários */
-  --border-color:#2A2A35;   /* Cor sutil para bordas */
+  /* Tema Claro */
+  --bg-light:      #FFFFFF; /* Fundo principal, branco */
+  --bg-off-light:  #F9FAFB; /* Fundo para cards e elementos elevados (um branco levemente cinza) */
+  --text-dark:     #1F2937; /* Cor de texto principal (cinza escuro) */
+  --text-muted:    #6B7280; /* Cor para textos secundários (cinza médio) */
+  --border-color:  #E5E7EB; /* Cor sutil para bordas (cinza claro) */
 
   /* Mapeamento para o tema */
-  --primary-color: var(--mnta);
-  --accent-color:  var(--vio);
-  --secondary-color: var(--bg-off-dark);
-  --text-color: var(--text-light);
+  --primary-color: var(--passa-verde);  /* Verde será o destaque principal */
+  --accent-color:  var(--passa-lilas);  /* Lilás para acentos ou variações */
+  --secondary-color: var(--passa-rosa); /* Rosa para acentos ou variações */
+  --text-color: var(--text-dark);
 
   /* Variáveis de apoio */
-  --bg: var(--bg-dark);
+  --bg: var(--bg-light);
   --line: var(--border-color);
 }
 
@@ -31,21 +33,20 @@
 }
 
 body {
-  background-color: var(--bg-dark);
-  color: var(--text-light);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
   font-family: var(--font-sans);
 }
 
-/* Textura de fundo de pontos */
+/* Sem a textura de dots para fundo branco, mas podemos adicionar se quiser */
 .bg-dots {
-  background-image: radial-gradient(var(--border-color) 1px, transparent 1px);
-  background-size: 1.5rem 1.5rem;
+  background-image: none; /* Desativa a textura de pontos para fundo claro */
 }
 
-/* Botões Atualizados */
+/* Botões Atualizados para tema CLARO */
 .btn-primary {
   background-color: var(--primary-color);
-  color: var(--bg-dark);
+  color: var(--bg-light); /* Texto branco para alto contraste */
   font-weight: 700;
   padding: 12px 28px;
   border-radius: 999px;
@@ -53,13 +54,13 @@ body {
 }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 25px var(--primary-color)/50; /* Efeito "glow" com a cor primária */
+  box-shadow: 0 4px 15px var(--primary-color)/30; /* Sombra sutil em vez de glow */
 }
 
 .btn-secondary {
   border: 1px solid var(--border-color);
   background-color: transparent;
-  color: var(--text-light);
+  color: var(--text-dark); /* Texto escuro */
   padding: 10px 24px;
   border-radius: 999px;
   font-weight: 700;
@@ -95,5 +96,5 @@ body {
   width: 120px;
   height: 4px;
   border-radius: 999px;
-  background: linear-gradient(90deg, var(--mnta), var(--rosa));
+  background: linear-gradient(90deg, var(--passa-verde), var(--passa-rosa));
 }

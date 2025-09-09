@@ -1,7 +1,7 @@
 // src/pages/Home.jsx
 
 import logo from "../assets/passabola.png";
-import ale from "../assets.ale.jpg";
+import ale from "../assets/ale.jpg";
 import luana from "../assets/luana.jpg";
 
 // sponsors placeholders

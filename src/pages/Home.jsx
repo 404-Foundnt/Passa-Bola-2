@@ -3,14 +3,14 @@
 import logo from "../assets/passabola.png";
 import ale from "../assets/ale.jpg";
 import luana from "../assets/luana.jpg";
+import React from "react";
 
-// sponsors placeholders
 const sponsors = [
   { src: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg", alt: "Google" },
-  { src: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg", alt: "Microsoft" },
-  { src: "https://upload.wikimedia.org/wikipedia/commons/0/08/Spotify_logo_with_text.svg", alt: "Spotify" },
-  { src: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Apple-logo.png", alt: "Apple" },
-  { src: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Meta_Platforms_Inc._logo.svg", alt: "Meta" },
+  { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/YouTube_2024.svg/300px-YouTube_2024.svg.png", alt: "Youtube" },
+  { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/300px-Adidas_2022_logo.svg.png", alt: "Adidas" },
+  { src: "https://upload.wikimedia.org/wikipedia/en/thumb/d/da/Puma_complete_logo.svg/300px-Puma_complete_logo.svg.png", alt: "Puma" },
+  { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/PlayStation_logo_and_wordmark.svg/300px-PlayStation_logo_and_wordmark.svg.png", alt: "Playstation" },
 ];
 
 export default function Home() {
@@ -175,7 +175,7 @@ export default function Home() {
           <h2 className="font-display text-2xl font-extrabold text-center mb-8 text-[var(--text-muted)]">Patrocinadores</h2>
           <div className="flex gap-x-12 gap-y-8 items-center justify-center flex-wrap opacity-60 grayscale brightness-200">
             {sponsors.map(s=>(
-              <img key={s.alt} src={s.src} alt={s.alt} className="h-8 object-contain" />
+              <img key={s.alt} src={s.src} alt={s.alt} className="h-8 w-20 object-contain" />
             ))}
           </div>
         </div>
@@ -183,3 +183,4 @@ export default function Home() {
     </>
   );
 }
+ 

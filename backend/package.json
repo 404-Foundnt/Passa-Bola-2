@@ -1,6 +1,7 @@
 {
   "name": "backend",
   "version": "1.0.0",
+  "type": "module",
   "description": "",
   "main": "server.js",
   "scripts": {
@@ -12,5 +13,8 @@
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "prisma": "^6.16.0"
   }
 }

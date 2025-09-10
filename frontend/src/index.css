@@ -1,0 +1,100 @@
+/* src/index.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@600;800;900&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Paleta Original "Passa a Bola" */
+  --passa-lilas: #6B3FA0;   /* Lilás original */
+  --passa-verde: #58C14E;   /* Verde original */
+  --passa-rosa: #D56AA0;    /* Rosa original */
+
+  /* Tema Claro */
+  --bg-light:      #FFFFFF; /* Fundo principal, branco */
+  --bg-off-light:  #F9FAFB; /* Fundo para cards e elementos elevados (um branco levemente cinza) */
+  --text-dark:     #1F2937; /* Cor de texto principal (cinza escuro) */
+  --text-muted:    #6B7280; /* Cor para textos secundários (cinza médio) */
+  --border-color:  #E5E7EB; /* Cor sutil para bordas (cinza claro) */
+
+  /* Mapeamento para o tema */
+  --primary-color: var(--passa-verde);  /* Verde será o destaque principal */
+  --accent-color:  var(--passa-lilas);  /* Lilás para acentos ou variações */
+  --secondary-color: var(--passa-rosa); /* Rosa para acentos ou variações */
+  --text-color: var(--text-dark);
+
+  /* Variáveis de apoio */
+  --bg: var(--bg-light);
+  --line: var(--border-color);
+}
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --font-display: "Poppins", var(--font-sans); /* Títulos */
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+}
+
+/* Sem a textura de dots para fundo branco, mas podemos adicionar se quiser */
+.bg-dots {
+  background-image: none; /* Desativa a textura de pontos para fundo claro */
+}
+
+/* Botões Atualizados para tema CLARO */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--bg-light); /* Texto branco para alto contraste */
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 999px;
+  transition: transform .15s ease, box-shadow .2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px var(--primary-color)/30; /* Sombra sutil em vez de glow */
+}
+
+.btn-secondary {
+  border: 1px solid var(--border-color);
+  background-color: transparent;
+  color: var(--text-dark); /* Texto escuro */
+  padding: 10px 24px;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: all .2s ease;
+}
+.btn-secondary:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  transform: translateY(-1px);
+}
+
+/* Tags Atualizadas */
+.tag {
+  background: var(--primary-color)/15;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color)/30;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: .85rem;
+}
+
+/* Linha decorativa em títulos */
+.title-line {
+  position: relative;
+}
+.title-line::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -12px;
+  width: 120px;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--passa-verde), var(--passa-rosa));
+}
